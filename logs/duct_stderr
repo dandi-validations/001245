@@ -1,0 +1,50 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-27 14:00:14,015 [    INFO] Validating 18 files
+2026-12-27 14:00:24,250 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:24,847 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:24,870 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:25,313 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:25,377 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:25,437 [    INFO] [1/18] sub-Finch-z-r12r13-21-held-in-minival-broadband/sub-Finch-z-r12r13-21-held-in-minival-broadband_ses-20210626.nwb: 3 issues
+2026-12-27 14:00:25,500 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:25,650 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:25,941 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:00:25,943 [    INFO] [2/18] sub-Finch-z-r12r13-21-held-in-minival-broadband/sub-Finch-z-r12r13-21-held-in-minival-broadband_ses-20210627.nwb: 3 issues
+2026-12-27 14:00:26,035 [    INFO] [3/18] sub-Finch-z-r12r13-21-held-in-minival-broadband/sub-Finch-z-r12r13-21-held-in-minival-broadband_ses-20210628.nwb: 3 issues
+2026-12-27 14:00:26,400 [    INFO] [4/18] sub-Finch-z-r12r13-21-held-in-minival/sub-Finch-z-r12r13-21-held-in-minival_ses-20210628.nwb: 3 issues
+2026-12-27 14:00:26,552 [    INFO] [5/18] sub-Finch-z-r12r13-21-held-in-minival/sub-Finch-z-r12r13-21-held-in-minival_ses-20210626.nwb: 3 issues
+2026-12-27 14:00:26,600 [    INFO] [6/18] sub-Finch-z-r12r13-21-held-in-minival/sub-Finch-z-r12r13-21-held-in-minival_ses-20210627.nwb: 3 issues
+2026-12-27 14:00:26,726 [    INFO] [7/18] sub-Finch-z-r12r13-21-held-out-calib/sub-Finch-z-r12r13-21-held-out-calib_ses-20210630.nwb: 3 issues
+2026-12-27 14:00:27,076 [    INFO] [8/18] sub-Finch-z-r12r13-21-held-out-calib/sub-Finch-z-r12r13-21-held-out-calib_ses-20210705.nwb: 3 issues
+2026-12-27 14:00:28,218 [    INFO] [9/18] sub-Finch-z-r12r13-21-held-out-calib/sub-Finch-z-r12r13-21-held-out-calib_ses-20210701.nwb: 3 issues
+2026-12-27 14:00:28,827 [    INFO] [10/18] sub-Finch-z-r12r13-21-held-in-calib-broadband/sub-Finch-z-r12r13-21-held-in-calib-broadband_ses-20210628.nwb: 3 issues
+2026-12-27 14:00:29,249 [    INFO] [11/18] sub-Finch-z-r12r13-21-held-in-calib-broadband/sub-Finch-z-r12r13-21-held-in-calib-broadband_ses-20210626.nwb: 3 issues
+2026-12-27 14:00:29,662 [    INFO] [12/18] sub-Finch-z-r12r13-21-held-in-calib/sub-Finch-z-r12r13-21-held-in-calib_ses-20210626.nwb: 3 issues
+2026-12-27 14:00:29,819 [    INFO] [13/18] sub-Finch-z-r12r13-21-held-in-calib/sub-Finch-z-r12r13-21-held-in-calib_ses-20210628.nwb: 3 issues
+2026-12-27 14:00:29,836 [    INFO] [14/18] sub-Finch-z-r12r13-21-held-out-calib-broadband/sub-Finch-z-r12r13-21-held-out-calib-broadband_ses-20210705.nwb: 3 issues
+2026-12-27 14:00:29,856 [    INFO] [15/18] sub-Finch-z-r12r13-21-held-in-calib-broadband/sub-Finch-z-r12r13-21-held-in-calib-broadband_ses-20210627.nwb: 3 issues
+2026-12-27 14:00:30,156 [    INFO] [16/18] sub-Finch-z-r12r13-21-held-in-calib/sub-Finch-z-r12r13-21-held-in-calib_ses-20210627.nwb: 3 issues
+2026-12-27 14:00:30,925 [    INFO] [17/18] sub-Finch-z-r12r13-21-held-out-calib-broadband/sub-Finch-z-r12r13-21-held-out-calib-broadband_ses-20210701.nwb: 3 issues
+2026-12-27 14:00:31,406 [    INFO] [18/18] sub-Finch-z-r12r13-21-held-out-calib-broadband/sub-Finch-z-r12r13-21-held-out-calib-broadband_ses-20210630.nwb: 3 issues
+2026-12-27 14:00:32,639 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 72
+By severity:
+  WARNING: 54
+  INFO: 18
+By validator:
+  nwbinspector: 54
+  dandi: 18
+By standard:
+  N/A: 54
+  DANDI-LAYOUT: 18
+2026-12-27 14:00:32,640 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.00.11Z-3797.log
+2026-12-27 14:00:33,401 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.00.33Z-9529.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
